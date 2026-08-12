@@ -145,7 +145,6 @@ ML pipeline using RSI, MACD, OBV indicators for NIFTY50.
 <img src="https://img.shields.io/badge/Scikit--Learn-111?style=for-the-badge&logo=scikitlearn"/>
 <img src="https://img.shields.io/badge/Pandas-111?style=for-the-badge&logo=pandas"/>
 <img src="https://img.shields.io/badge/NumPy-111?style=for-the-badge&logo=numpy"/>
-<img src="https://img.shields.io/badge/XGBoost-111?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/LangChain-111?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/HuggingFace-111?style=for-the-badge"/>
 </p>
