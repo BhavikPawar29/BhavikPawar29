@@ -63,7 +63,7 @@
 <a href="mailto:bhavikdeepawar007@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="40"/></a>
 <a href="https://www.linkedin.com/in/bhavik-pawar-6022a2289"><img src="https://skillicons.dev/icons?i=linkedin" height="40"/></a>
 <a href="https://github.com/BhavikPawar29"><img src="https://skillicons.dev/icons?i=github" height="40"/></a>
-<a href="https://x.com/BhavikPawar1899"><img src="https://skillicons.dev/icons?i=twitter" height="40"/></a>
+<a href="https://x.com/BhavikPawar1899"><img src="https://skillicons.dev/icons?i=x" height="40"/></a>
 <a href="https://www.instagram.com/hereslooking.atyou"><img src="https://skillicons.dev/icons?i=instagram" height="40"/></a>
 </p>
 
