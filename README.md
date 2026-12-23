@@ -5,7 +5,6 @@
   <img src="https://raw.githubusercontent.com/BhavikPawar29/BhavikPawar29/main/assets/header_2.png" width="1200" height="700"/>
 </p>
 
-<h2 align="center">Hello There !!! I'm Bhavik Pawar</h2>
 
 ---
 
@@ -36,6 +35,7 @@
 
 ---
 
+<h2 align="center">Hello There !!! I'm Bhavik Pawar</h2>
 
 ## ![About Me](https://img.shields.io/badge/About_Me-0d1117?style=for-the-badge&labelColor=238636&color=0d1117)
 
