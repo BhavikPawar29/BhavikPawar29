@@ -9,6 +9,34 @@
 
 ---
 
+
+<!-- ================= SOCIAL LINKS ================= -->
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/bhavik-pawar-6022a2289">
+    <img src="https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  &nbsp;
+  <a href="mailto:bhavikdeepawar007@gmail.com">
+    <img src="https://img.shields.io/badge/GMAIL-111111?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  &nbsp;
+  <a href="https://github.com/BhavikPawar29">
+    <img src="https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  &nbsp;
+  <a href="https://www.instagram.com/hereslooking.atyou">
+    <img src="https://img.shields.io/badge/INSTAGRAM-111111?style=for-the-badge&logo=instagram&logoColor=white"/>
+  </a>
+  &nbsp;
+  <a href="https://x.com/BhavikPawar1899">
+    <img src="https://img.shields.io/badge/X-111111?style=for-the-badge&logo=x&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+
 ## ![About Me](https://img.shields.io/badge/About_Me-0d1117?style=for-the-badge&labelColor=238636&color=0d1117)
 
 <table>
@@ -51,7 +79,7 @@ Hey there! I'm **Bhavik Pawar**, a Computer Science student who enjoys exploring
 
 ---
 
-## ![Connect](https://img.shields.io/badge/Connect_With_Me-0d1117?style=for-the-badge&labelColor=1f6feb&color=0d1117)
+<!-- ## ![Connect](https://img.shields.io/badge/Connect_With_Me-0d1117?style=for-the-badge&labelColor=1f6feb&color=0d1117)
 
 <p align="center">
   <a href="mailto:bhavikdeepawar007@gmail.com">
@@ -75,7 +103,7 @@ Hey there! I'm **Bhavik Pawar**, a Computer Science student who enjoys exploring
   </a>
 </p>
 
----
+--- -->
 
 ## ![GitHub Status](https://img.shields.io/badge/GitHub_Status-0d1117?style=for-the-badge&labelColor=e3a517&color=0d1117)
 
