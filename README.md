@@ -70,9 +70,9 @@ I believe in learning by building — understanding concepts from first principl
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1000&color=14B8A6&center=true&vCenter=true&width=500&lines=Learning+Rust+%F0%9F%A6%80;Exploring+AI+World+Models+%F0%9F%A4%96;Passionate+Cinephile+%F0%9F%8E%AC" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1000&color=F0F0F0&center=true&vCenter=true&width=500&lines=Learning+Rust+%F0%9F%A6%80;Exploring+AI+World+Models+%F0%9F%A4%96;Passionate+Cinephile+%F0%9F%8E%AC" alt="Typing SVG"/>
   </a>
-</p>
+</p
 
 ---
 
