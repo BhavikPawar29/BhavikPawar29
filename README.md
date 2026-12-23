@@ -6,82 +6,86 @@
   <img src="https://raw.githubusercontent.com/BhavikPawar29/BhavikPawar29/main/assets/header_2.png" width="100%" />
 </p>
 
-<h1 align="center">Bhavik Pawar</h1>
+<h1 align="center">Bhavik D. H. Pawar</h1>
 
 <p align="center">
-  <code>Software Engineer in Progress</code>
-  &nbsp;·&nbsp;
-  <code>Systems</code>
-  &nbsp;·&nbsp;
-  <code>Backend</code>
-  &nbsp;·&nbsp;
-  <code>AI</code>
+  <code>Backend Development</code> · <code>Rust</code> · <code>AI</code>
 </p>
 
 <p align="center">
-  Building things from first principles.
-  <br/>
-  Understanding systems beyond the abstraction.
+  Building, breaking and understanding things.
 </p>
 
 ---
 
-<!-- ================= ABOUT ================= -->
+## About Me
 
-## About
+I'm a Computer Science student interested in building software, exploring emerging technologies and understanding how things work beneath the surface.
 
-I'm a Computer Science student interested in building reliable software and understanding the systems that make it work.
-
-Currently exploring:
-
-- **Rust** — systems programming and backend engineering.
-- **Distributed Systems** — storage, networking and scalable infrastructure.
-- **AI & GraphRAG** — knowledge graphs and intelligent retrieval.
-- **Low-level Computing** — memory, performance and GPU architecture.
-
-I enjoy working close to the fundamentals, learning through implementation, and turning ideas into working systems.
+- Currently working on **Breaking Ice**, a community ice-breaking platform.
+- Learning **Rust** and exploring systems and backend engineering.
+- Exploring **AI World Models** and intelligent systems.
+- Interested in cybersecurity, infrastructure and low-level computing.
+- A passionate cinephile who enjoys watching and discussing movies.
 
 ---
 
-<!-- ================= CURRENT WORK ================= -->
+## Selected Work
 
-## Currently Building
+A collection of projects spanning backend engineering, artificial intelligence and machine learning.
 
-| Project | Description |
-|:--|:--|
-| **CloudRack** | A Rust-based cloud storage and backend infrastructure project. |
-| **AGRAG** | An independent Rust implementation of an Adaptive GraphRAG pipeline. |
-| **FastURL** | A URL shortener exploring backend architecture, caching and distributed deployment. |
-| **Breaking Ice** | A community-oriented ice-breaking platform. |
+<details>
+<summary><b>01 · Sanctum</b> — Multi-tenant SaaS Backend</summary>
+
+Multi-tenant SaaS backend with authentication, RBAC, and scalable architecture.
+
+</details>
+
+<details>
+<summary><b>02 · VectorDoc</b> — Document Intelligence</summary>
+
+RAG-based document intelligence system using embeddings and LLMs.
+
+</details>
+
+<details>
+<summary><b>03 · Stock Prediction Pipeline</b> — Machine Learning</summary>
+
+ML pipeline using RSI, MACD and OBV indicators for NIFTY50.
+
+</details>
 
 ---
 
-<!-- ================= TECHNOLOGIES ================= -->
-
-## Technologies
+## Languages & Technologies
 
 **Languages**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=rust,c,cpp,python,java,js,ts&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,java,js,rust,sql&theme=dark" />
 </p>
 
-**Backend & Infrastructure**
+**Backend & Systems**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,redis,docker,aws,nodejs,fastapi,linux,git&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=fastapi,django,flask,nodejs,postgres,mysql,sqlite,redis,mongodb,docker,aws&theme=dark" />
 </p>
 
 **AI & Machine Learning**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn&theme=dark" />
+  <img src="https://cdn.simpleicons.org/langchain/00E5C3" height="48" />
   <img src="https://cdn.simpleicons.org/huggingface/00E5C3" height="48" />
 </p>
 
----
+**Tools & Environment**
 
-<!-- ================= GITHUB STATS ================= -->
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,linux,jupyter,vscode,idea&theme=dark" />
+</p>
+
+---
 
 ## GitHub Activity
 
@@ -91,7 +95,7 @@ I enjoy working close to the fundamentals, learning through implementation, and 
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=BhavikPawar29&theme=transparent&hide_border=true&ring=00E5C3&fire=00E5C3&currStreakLabel=00E5C3&sideLabels=C9D1D9&dates=8B949E&background=0D1117" />
+  <img width="75%" src="https://streak-stats.demolab.com?user=BhavikPawar29&theme=transparent&hide_border=true&ring=00E5C3&fire=00E5C3&currStreakLabel=00E5C3&background=0D1117" />
 </p>
 
 <p align="center">
@@ -100,42 +104,30 @@ I enjoy working close to the fundamentals, learning through implementation, and 
 
 ---
 
-<!-- ================= CONNECT ================= -->
-
-## Connect
+## Find Me Elsewhere
 
 <p align="center">
-  <a href="mailto:bhavikdeepawar007@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" height="35" />
-  </a>
+  <a href="mailto:bhavikdeepawar007@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="36"/></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/bhavik-pawar-6022a2289">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="35" />
-  </a>
+  <a href="https://www.linkedin.com/in/bhavik-pawar-6022a2289"><img src="https://skillicons.dev/icons?i=linkedin" height="36"/></a>
   &nbsp;
-  <a href="https://github.com/BhavikPawar29">
-    <img src="https://skillicons.dev/icons?i=github" height="35" />
-  </a>
+  <a href="https://github.com/BhavikPawar29"><img src="https://skillicons.dev/icons?i=github" height="36"/></a>
   &nbsp;
-  <a href="https://www.instagram.com/hereslooking.atyou">
-    <img src="https://skillicons.dev/icons?i=instagram" height="35" />
-  </a>
+  <a href="https://www.instagram.com/hereslooking.atyou"><img src="https://skillicons.dev/icons?i=instagram" height="36"/></a>
   &nbsp;
-  <a href="https://x.com/BhavikPawar1899">
-    <img src="https://cdn.simpleicons.org/x/FFFFFF" height="35" />
-  </a>
+  <a href="https://x.com/BhavikPawar1899"><img src="https://cdn.simpleicons.org/x/FFFFFF" height="36"/></a>
 </p>
 
 <p align="center">
   <a href="https://bhavik-pawar.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-0D1117?style=flat-square&logo=vercel&logoColor=00E5C3&labelColor=0D1117" />
+    <img src="https://img.shields.io/badge/VISIT_PORTFOLIO-0D1117?style=for-the-badge&logo=vercel&logoColor=00E5C3" />
   </a>
 </p>
 
 ---
 
 <p align="center">
-  <sub>Curiosity over convention. Understanding over abstraction.</sub>
+  <sub>Curiosity drives exploration. Understanding drives creation.</sub>
 </p>
 
 <p align="center">
