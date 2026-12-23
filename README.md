@@ -79,32 +79,6 @@ Hey there! I'm **Bhavik Pawar**, a Computer Science student who enjoys exploring
 
 ---
 
-<!-- ## ![Connect](https://img.shields.io/badge/Connect_With_Me-0d1117?style=for-the-badge&labelColor=1f6feb&color=0d1117)
-
-<p align="center">
-  <a href="mailto:bhavikdeepawar007@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Gmail"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/bhavik-pawar-6022a2289">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/BhavikPawar29">
-    <img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.instagram.com/hereslooking.atyou">
-    <img src="https://skillicons.dev/icons?i=instagram" height="40" alt="Instagram"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://x.com/BhavikPawar1899">
-    <img src="https://cdn.simpleicons.org/x/ffffff" height="40" alt="X"/>
-  </a>
-</p>
-
---- -->
-
 ## ![GitHub Status](https://img.shields.io/badge/GitHub_Status-0d1117?style=for-the-badge&labelColor=e3a517&color=0d1117)
 
 <p align="center">
@@ -135,11 +109,11 @@ Hey there! I'm **Bhavik Pawar**, a Computer Science student who enjoys exploring
 ### ![Languages](https://img.shields.io/badge/Languages-0d1117?style=flat-square&labelColor=1f6feb&color=0d1117)
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Rust-111?style=for-the-badge&logo=rust"/>
   <img src="https://img.shields.io/badge/Python-111?style=for-the-badge&logo=python"/>
   <img src="https://img.shields.io/badge/C++-111?style=for-the-badge&logo=c%2B%2B"/>
   <img src="https://img.shields.io/badge/Java-111?style=for-the-badge&logo=java"/>
   <img src="https://img.shields.io/badge/JavaScript-111?style=for-the-badge&logo=javascript"/>
-  <img src="https://img.shields.io/badge/Rust-111?style=for-the-badge&logo=rust"/>
   <img src="https://img.shields.io/badge/SQL-111?style=for-the-badge&logo=mysql"/>
 </p>
 
@@ -148,6 +122,7 @@ Hey there! I'm **Bhavik Pawar**, a Computer Science student who enjoys exploring
 ### ![Backend](https://img.shields.io/badge/Backend_&_Systems-0d1117?style=flat-square&labelColor=238636&color=0d1117)
 
 <p align="center">
+   <img src="https://img.shields.io/badge/Axum-111?style=for-the-badge&logo=rust&logoColor=white"/>
   <img src="https://img.shields.io/badge/FastAPI-111?style=for-the-badge&logo=fastapi"/>
   <img src="https://img.shields.io/badge/Django-111?style=for-the-badge&logo=django"/>
   <img src="https://img.shields.io/badge/Flask-111?style=for-the-badge&logo=flask"/>
