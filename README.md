@@ -246,7 +246,7 @@ RAG-based document intelligence system using embeddings and LLMs.
 <!-- ================= FOOTER ================= -->
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/BhavikPawar29/BhavikPawar29/main/assets/bg8.jpg" width="900" height="500"/>
+  <img src="https://raw.githubusercontent.com/BhavikPawar29/BhavikPawar29/main/assets/bg8.jpg" width="750" height="420"/>
 </p>
 
 <p align="center">
