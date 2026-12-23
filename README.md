@@ -83,20 +83,6 @@ Hey there! I'm **Bhavik Pawar**, a Computer Science student who enjoys exploring
 
 ---
 
-<!-- ## ![GitHub Status](https://img.shields.io/badge/GitHub_Status-0d1117?style=for-the-badge&labelColor=e3a517&color=0d1117)
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats-one-phi-90.vercel.app/api?username=BhavikPawar29&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
-  <img width="49%" src="https://github-readme-stats-one-phi-90.vercel.app/api/top-langs/?username=BhavikPawar29&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&hide=Jupyter%20Notebook&langs_count=8&size_weight=0.3&count_weight=0.7"/>
-</p>
-
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=BhavikPawar29&theme=tokyonight&hide_border=true&background=0D1117"/>
-</p>
-
---- -->
-
-
 ## ![GitHub Stats](https://img.shields.io/badge/GitHub_Stats-0d1117?style=for-the-badge&labelColor=14B8A6&color=0d1117)
 
 <p align="center">
@@ -109,16 +95,75 @@ Hey there! I'm **Bhavik Pawar**, a Computer Science student who enjoys exploring
 </p>
 
 
-## ![Featured Projects](https://img.shields.io/badge/Featured_Projects-0d1117?style=for-the-badge&labelColor=b94848&color=0d1117)
 
-| Project | Description |
-|:--|:--|
-| **CloudRack** | A Rust-based cloud storage and backend infrastructure project. |
-| **Breaking Ice** | Community ice-breaking platform. |
-| **Sanctum** | Multi-tenant SaaS backend with authentication, RBAC, and scalable architecture. |
-| **VectorDoc** | RAG-based document intelligence system using embeddings + LLMs. |
+## ![Selected Works](https://img.shields.io/badge/Selected_Works-0d1117?style=for-the-badge&labelColor=14B8A6&color=0d1117)
 
----
+<table width="100%">
+<tr>
+<td width="30%" valign="top">
+
+<img src="https://img.shields.io/badge/CLOUDRACK-14B8A6?style=for-the-badge&logo=rust&logoColor=white"/>
+
+</td>
+<td width="70%">
+
+Rust-based cloud storage and backend infrastructure project.
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2"><hr/></td>
+</tr>
+
+<tr>
+<td width="30%" valign="top">
+
+<img src="https://img.shields.io/badge/BREAKING_ICE-E63946?style=for-the-badge"/>
+
+</td>
+<td width="70%">
+
+Community ice-breaking platform.
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2"><hr/></td>
+</tr>
+
+<tr>
+<td width="30%" valign="top">
+
+<img src="https://img.shields.io/badge/SANCTUM-14B8A6?style=for-the-badge"/>
+
+</td>
+<td width="70%">
+
+Multi-tenant SaaS backend with authentication, RBAC, and scalable architecture.
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2"><hr/></td>
+</tr>
+
+<tr>
+<td width="30%" valign="top">
+
+<img src="https://img.shields.io/badge/VECDOC-E63946?style=for-the-badge"/>
+
+</td>
+<td width="70%">
+
+RAG-based document intelligence system using embeddings and LLMs.
+
+</td>
+</tr>
+</table>
+
 
 
 ## ![Tech Stack](https://img.shields.io/badge/Tech_Stack-0d1117?style=for-the-badge&labelColor=e3a517&color=0d1117)
