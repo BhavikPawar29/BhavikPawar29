@@ -37,8 +37,6 @@
 
 <h2 align="center">Hello There !!! I'm Bhavik Pawar</h2>
 
----
-
 ## ![About Me](https://img.shields.io/badge/01_—_ABOUT_ME-0D1117?style=for-the-badge&labelColor=14B8A6&color=0D1117)
 
 <table>
