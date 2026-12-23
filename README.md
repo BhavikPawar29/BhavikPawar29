@@ -14,46 +14,27 @@
 
 \<table>
 \<tr>
-\<td valign="top" width="50%">
+\<td width="65%" valign="middle">
 
+Hey there! I'm **Bhavik Pawar**, a Computer Science student who enjoys exploring technology, understanding how things work, and solving problems. I'm particularly interested in systems programming, backend engineering, and the evolving world of AI. I enjoy learning new concepts and turning ideas into practical projects.
 
-
-\<br/>
-
-
-\<br/>
-  **CloudRack** — Rust-based cloud storage and backend infrastructure.
-
-
-\<br/>
-  
-
-
-\<br/>
-  
-
-
-\<br/>
-  
-
-\
-
-
-
-\<br/>
-  
-
-
-\<br/>
-  I'm a passionate cinephile who finds joy in watching and discussing movies.
+\<p align="center">
+🦀 Learning Rust & Systems Programming\<br/>
+🤖 Exploring AI & World Models\<br/>
+🎬 Passionate Cinephile\<br/>
+☁️ Working on CloudRack
+\</p>
 
 \</td>
-
-\<td width="50%" align="center" valign="top">
+\<td width="35%" align="center" valign="middle">
 \<img src="[https://raw.githubusercontent.com/BhavikPawar29/BhavikPawar29/main/assets/programmer.jpg](https://raw.githubusercontent.com/BhavikPawar29/BhavikPawar29/main/assets/programmer.jpg)" width="100%"/>
 \</td>
 \</tr>
 \</table>
+
+\<p align="center">
+[![Typing SVG]\([https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Learning+Rust+%F0%9F%A6%80;Exploring+AI+World+Models+%F0%9F%A4%96;Passionate+Cinephile+%F0%9F%8E%AC)\](https://git.io/typing-svg](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=15\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=500\&lines=Learning+Rust+%F0%9F%A6%80;Exploring+AI+World+Models+%F0%9F%A4%96;Passionate+Cinephile+%F0%9F%8E%AC\)]\(https://git.io/typing-svg))
+\</p>
 
 ---
 
@@ -61,7 +42,9 @@
 
 \<p align="center">
 \<img src="[https://komarev.com/ghpvc/?username=BhavikPawar29&style=for-the-badge&color=blue&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=BhavikPawar29\&style=for-the-badge\&color=blue\&label=PROFILE+VIEWS)"/>
+\&nbsp;
 \<img src="[https://img.shields.io/github/stars/BhavikPawar29?style=for-the-badge&color=yellow&label=STARS](https://img.shields.io/github/stars/BhavikPawar29?style=for-the-badge\&color=yellow\&label=STARS)"/>
+\&nbsp;
 \<img src="[https://img.shields.io/github/followers/BhavikPawar29?style=for-the-badge&color=green&label=FOLLOWERS](https://img.shields.io/github/followers/BhavikPawar29?style=for-the-badge\&color=green\&label=FOLLOWERS)"/>
 \</p>
 
@@ -98,12 +81,12 @@
 
 ##
 
-| Project          | Description                                                                                                                                                                       |
-| :--------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **CloudRack**    | A Rust-based cloud storage and backend infrastructure project.                                                                                                                    |
-| **Sanctum**      | Multi-tenant SaaS backend with authentication, RBAC, and scalable architecture.                                                                                                   |
-| **VectorDoc**    | RAG-based document intelligence system using embeddings + LLMs.                                                                                                                   |
-| **Breaking Ice** | Community ice-breaking platform. \<img src="[https://img.shields.io/badge/COMPLETED-238636?style=flat-square](https://img.shields.io/badge/COMPLETED-238636?style=flat-square)"/> |
+| Project          | Description                                                                     |
+| :--------------- | :------------------------------------------------------------------------------ |
+| **CloudRack**    | A Rust-based cloud storage and backend infrastructure project.                  |
+| **Breaking Ice** | Community ice-breaking platform.                                                |
+| **Sanctum**      | Multi-tenant SaaS backend with authentication, RBAC, and scalable architecture. |
+| **VectorDoc**    | RAG-based document intelligence system using embeddings + LLMs.                 |
 
 ---
 
@@ -111,13 +94,14 @@
 
 ###
 
+\<p align="center"> \<img src="[https://skillicons.dev/icons?i=python,cpp,java,js,rust,sql](https://skillicons.dev/icons?i=python,cpp,java,js,rust,sql)"/> \</p>
+
+---
+
+###
+
 \<p align="center">
-\<img src="[https://img.shields.io/badge/Python-111?style=for-the-badge&logo=python](https://img.shields.io/badge/Python-111?style=for-the-badge\&logo=python)"/>
-\<img src="[https://img.shields.io/badge/C++-111?style=for-the-badge&logo=c%2B%2B](https://img.shields.io/badge/C++-111?style=for-the-badge\&logo=c%2B%2B)"/>
-\<img src="[https://img.shields.io/badge/Java-111?style=for-the-badge&logo=java](https://img.shields.io/badge/Java-111?style=for-the-badge\&logo=java)"/>
-\<img src="[https://img.shields.io/badge/JavaScript-111?style=for-the-badge&logo=javascript](https://img.shields.io/badge/JavaScript-111?style=for-the-badge\&logo=javascript)"/>
-\<img src="[https://img.shields.io/badge/Rust-111?style=for-the-badge&logo=rust](https://img.shields.io/badge/Rust-111?style=for-the-badge\&logo=rust)"/>
-\<img src="[https://img.shields.io/badge/SQL-111?style=for-the-badge&logo=mysql](https://img.shields.io/badge/SQL-111?style=for-the-badge\&logo=mysql)"/>
+\<img src="[https://skillicons.dev/icons?i=fastapi,django,flask,nodejs](https://skillicons.dev/icons?i=fastapi,django,flask,nodejs)"/>
 \</p>
 
 ---
@@ -125,51 +109,38 @@
 ###
 
 \<p align="center">
-\<img src="[https://img.shields.io/badge/FastAPI-111?style=for-the-badge&logo=fastapi](https://img.shields.io/badge/FastAPI-111?style=for-the-badge\&logo=fastapi)"/>
-\<img src="[https://img.shields.io/badge/Django-111?style=for-the-badge&logo=django](https://img.shields.io/badge/Django-111?style=for-the-badge\&logo=django)"/>
-\<img src="[https://img.shields.io/badge/Flask-111?style=for-the-badge&logo=flask](https://img.shields.io/badge/Flask-111?style=for-the-badge\&logo=flask)"/>
-\<img src="[https://img.shields.io/badge/Node.js-111?style=for-the-badge&logo=node.js](https://img.shields.io/badge/Node.js-111?style=for-the-badge\&logo=node.js)"/>
-\<img src="[https://img.shields.io/badge/REST%20APIs-111?style=for-the-badge](https://img.shields.io/badge/REST%20APIs-111?style=for-the-badge)"/>
+\<img src="[https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn](https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn)"/>
+\<img src="[https://cdn.simpleicons.org/langchain](https://cdn.simpleicons.org/langchain)" height="48"/>
+\<img src="[https://cdn.simpleicons.org/huggingface](https://cdn.simpleicons.org/huggingface)" height="48"/>
 \</p>
 
 ---
 
 ###
 
-\<p align="center"> \<img src="[https://img.shields.io/badge/TensorFlow-111?style=for-the-badge&logo=tensorflow](https://img.shields.io/badge/TensorFlow-111?style=for-the-badge\&logo=tensorflow)"/> \<img src="[https://img.shields.io/badge/PyTorch-111?style=for-the-badge&logo=pytorch](https://img.shields.io/badge/PyTorch-111?style=for-the-badge\&logo=pytorch)"/> \<img src="[https://img.shields.io/badge/Scikit--Learn-111?style=for-the-badge&logo=scikitlearn](https://img.shields.io/badge/Scikit--Learn-111?style=for-the-badge\&logo=scikitlearn)"/> \<img src="[https://img.shields.io/badge/Pandas-111?style=for-the-badge&logo=pandas](https://img.shields.io/badge/Pandas-111?style=for-the-badge\&logo=pandas)"/> \<img src="[https://img.shields.io/badge/NumPy-111?style=for-the-badge&logo=numpy](https://img.shields.io/badge/NumPy-111?style=for-the-badge\&logo=numpy)"/> \<img src="[https://img.shields.io/badge/LangChain-111?style=for-the-badge](https://img.shields.io/badge/LangChain-111?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/HuggingFace-111?style=for-the-badge](https://img.shields.io/badge/HuggingFace-111?style=for-the-badge)"/> \</p>
-
----
-
-###
-
-\<p align="center"> \<img src="[https://img.shields.io/badge/PostgreSQL-111?style=for-the-badge&logo=postgresql](https://img.shields.io/badge/PostgreSQL-111?style=for-the-badge\&logo=postgresql)"/> \<img src="[https://img.shields.io/badge/MySQL-111?style=for-the-badge&logo=mysql](https://img.shields.io/badge/MySQL-111?style=for-the-badge\&logo=mysql)"/> \<img src="[https://img.shields.io/badge/SQLite-111?style=for-the-badge&logo=sqlite](https://img.shields.io/badge/SQLite-111?style=for-the-badge\&logo=sqlite)"/> \<img src="[https://img.shields.io/badge/Redis-111?style=for-the-badge&logo=redis](https://img.shields.io/badge/Redis-111?style=for-the-badge\&logo=redis)"/> \<img src="[https://img.shields.io/badge/MongoDB-111?style=for-the-badge&logo=mongodb](https://img.shields.io/badge/MongoDB-111?style=for-the-badge\&logo=mongodb)"/> \<img src="[https://img.shields.io/badge/Docker-111?style=for-the-badge&logo=docker](https://img.shields.io/badge/Docker-111?style=for-the-badge\&logo=docker)"/> \<img src="[https://img.shields.io/badge/AWS-111?style=for-the-badge&logo=amazonaws](https://img.shields.io/badge/AWS-111?style=for-the-badge\&logo=amazonaws)"/> \</p>
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis,mongodb,docker,aws](https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis,mongodb,docker,aws)"/>
+\</p>
 
 ---
 
 ###
 
 \<p align="center">
-\<img src="[https://img.shields.io/badge/Git-111?style=for-the-badge&logo=git](https://img.shields.io/badge/Git-111?style=for-the-badge\&logo=git)"/>
-\<img src="[https://img.shields.io/badge/GitHub-111?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-111?style=for-the-badge\&logo=github)"/>
-\<img src="[https://img.shields.io/badge/Linux-111?style=for-the-badge&logo=linux](https://img.shields.io/badge/Linux-111?style=for-the-badge\&logo=linux)"/>
-\<img src="[https://img.shields.io/badge/Jupyter-111?style=for-the-badge&logo=jupyter](https://img.shields.io/badge/Jupyter-111?style=for-the-badge\&logo=jupyter)"/>
-\<img src="[https://img.shields.io/badge/VS%20Code-111?style=for-the-badge&logo=visualstudiocode](https://img.shields.io/badge/VS%20Code-111?style=for-the-badge\&logo=visualstudiocode)"/>
-\<img src="[https://img.shields.io/badge/IntelliJ-111?style=for-the-badge&logo=intellijidea](https://img.shields.io/badge/IntelliJ-111?style=for-the-badge\&logo=intellijidea)"/>
+\<img src="[https://skillicons.dev/icons?i=git,github,linux,jupyter,vscode,idea](https://skillicons.dev/icons?i=git,github,linux,jupyter,vscode,idea)"/>
 \</p>
 
 ---
 
 ##
 
-\<p align="center">
-\<a href="[https://bhavik-pawar.vercel.app/](https://bhavik-pawar.vercel.app/)">
-\<img src="[https://img.shields.io/badge/Visit%20Portfolio-111?style=for-the-badge](https://img.shields.io/badge/Visit%20Portfolio-111?style=for-the-badge)"/>
-\</a>
-\</p>
+\<p align="center"> \<a href="[https://bhavik-pawar.vercel.app/](https://bhavik-pawar.vercel.app/)"> \<img src="[https://img.shields.io/badge/Visit%20Portfolio-111?style=for-the-badge](https://img.shields.io/badge/Visit%20Portfolio-111?style=for-the-badge)"/> \</a> \</p>
 
 ---
 
-\<!-- FOOTER IMAGE -->
+\<!-- ================= FOOTER ================= -->
 
 \<p align="center"> \<img src="[https://raw.githubusercontent.com/BhavikPawar29/BhavikPawar29/main/assets/bg8.jpg](https://raw.githubusercontent.com/BhavikPawar29/BhavikPawar29/main/assets/bg8.jpg)" width="900" height="500"/> \</p>
+
+\<p align="center"> \<sub>With great curiosity comes great creation. 🕷️\</sub> \</p>
 
