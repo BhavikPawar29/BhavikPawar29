@@ -250,5 +250,5 @@ RAG-based document intelligence system using embeddings and LLMs.
 </p>
 
 <p align="center">
-  <sub>With great curiosity comes great creation. 🕷️</sub>
+  <strong><span style="color:#14B8A6;">With great curiosity comes great creation. 🕷️</span></strong>
 </p>
