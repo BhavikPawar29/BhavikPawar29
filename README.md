@@ -1,226 +1,196 @@
+<!-- ================= HERO ================= -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/BhavikPawar29/BhavikPawar29/main/assets/header_2.png" width="1200" height="700"/>
+</p>
 
-
-\<!-- ================= HERO ================= -->
-
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/BhavikPawar29/BhavikPawar29/main/assets/header_2.png](https://raw.githubusercontent.com/BhavikPawar29/BhavikPawar29/main/assets/header_2.png)" width="1200" height="700"/>
-\</p>
-
-\<h2 align="center">Hello There !!! I'm Bhavik Pawar\</h2>
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/FRIENDLY_NEIGHBORHOOD-DEVELOPER-E62429?style=for-the-badge&labelColor=0D1117](https://img.shields.io/badge/FRIENDLY_NEIGHBORHOOD-DEVELOPER-E62429?style=for-the-badge\&labelColor=0D1117)"/>
-\</p>
+<h2 align="center">Hello There !!! I'm Bhavik Pawar</h2>
 
 ---
 
-## 🕸️ About Me
+## ![About Me](https://img.shields.io/badge/About_Me-0d1117?style=for-the-badge&labelColor=238636&color=0d1117)
 
-\<table>
-\<tr>
-\<td valign="top" width="50%">
+<table>
+<tr>
+<td valign="top" width="50%">
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1000&color=58A6FF&width=435&lines=Building+Breaking+Ice+🧊;Learning+Rust+🦀;Exploring+AI+World+Models+🤖;Passionate+Cinephile+🎬)](https://git.io/typing-svg)
 
+<br/>
 
-\<br/>
+![Working On](https://img.shields.io/badge/Working_On-0d1117?style=for-the-badge&labelColor=238636&color=0d1117)<br/>
+&nbsp;&nbsp;[Breaking Ice](https://github.com/BhavikPawar29) — community ice-breaking platform
 
+![Learning](https://img.shields.io/badge/Learning-0d1117?style=for-the-badge&labelColor=1f6feb&color=0d1117)<br/>
+&nbsp;&nbsp;![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 
-\<br/>
-  **CloudRack** — Rust-based cloud storage and backend infrastructure.
+![Seeking Help](https://img.shields.io/badge/Seeking_Help_With-0d1117?style=for-the-badge&labelColor=6e40c9&color=0d1117)<br/>
+&nbsp;&nbsp;![AI](https://img.shields.io/badge/AI_World_Models-6e40c9?style=flat-square&logo=OpenAI&logoColor=white)
 
+![Ask Me](https://img.shields.io/badge/Ask_Me_About-0d1117?style=for-the-badge&labelColor=b94848&color=0d1117)<br/>
+&nbsp;&nbsp;
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 
-\<br/>
-  
+![Contact](https://img.shields.io/badge/Reach_Me_At-0d1117?style=for-the-badge&labelColor=D14836&color=0d1117)<br/>
+&nbsp;&nbsp;[![Gmail](https://img.shields.io/badge/bhavikdeepawar007@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:bhavikdeepawar007@gmail.com)
 
+![Fun Fact](https://img.shields.io/badge/Fun_Fact-0d1117?style=for-the-badge&labelColor=e3a517&color=0d1117)<br/>
+&nbsp;&nbsp;I'm a passionate cinephile who finds joy in watching and discussing movies.
 
-\<br/>
-  
-
-
-\<br/>
-  
-
-\
-
-
-
-\<br/>
-  
-
-
-\<br/>
-  I'm a passionate cinephile who finds joy in watching and discussing movies.
-
-\</td>
-
-\<td width="50%" align="center" valign="top">
-&#x20; \<img src="[https://raw.githubusercontent.com/BhavikPawar29/BhavikPawar29/main/assets/programmer.jpg](https://raw.githubusercontent.com/BhavikPawar29/BhavikPawar29/main/assets/programmer.jpg)" width="100%"/>
-\</td>
-\</tr>
-\</table>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="https://raw.githubusercontent.com/BhavikPawar29/BhavikPawar29/main/assets/programmer.jpg" width="100%"/>
+</td>
+</tr>
+</table>
 
 ---
 
-## 🕷️ Profile Snapshot
+## ![Profile Snapshot](https://img.shields.io/badge/Profile_Snapshot-0d1117?style=for-the-badge&labelColor=6e40c9&color=0d1117)
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=BhavikPawar29&style=for-the-badge&color=E62429&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=BhavikPawar29\&style=for-the-badge\&color=E62429\&label=PROFILE+VIEWS)"/>
-&#x20; \<img src="[https://img.shields.io/github/stars/BhavikPawar29?style=for-the-badge&color=0476F2&label=STARS](https://img.shields.io/github/stars/BhavikPawar29?style=for-the-badge\&color=0476F2\&label=STARS)"/>
-&#x20; \<img src="[https://img.shields.io/github/followers/BhavikPawar29?style=for-the-badge&color=E62429&label=FOLLOWERS](https://img.shields.io/github/followers/BhavikPawar29?style=for-the-badge\&color=E62429\&label=FOLLOWERS)"/>
-\</p>
-
----
-
-## 🕸️ Connect With Me
-
-\<p align="center">
-&#x20; \<a href="mailto\:bhavikdeepawar007\@gmail.com">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=gmail](https://skillicons.dev/icons?i=gmail)" height="40"/>
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/bhavik-pawar-6022a2289](https://www.linkedin.com/in/bhavik-pawar-6022a2289)">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" height="40"/>
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/BhavikPawar29](https://github.com/BhavikPawar29)">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" height="40"/>
-&#x20; \</a>
-&#x20; \<a href="[https://www.instagram.com/hereslooking.atyou](https://www.instagram.com/hereslooking.atyou)">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=instagram](https://skillicons.dev/icons?i=instagram)" height="40"/>
-&#x20; \</a>
-&#x20; \<a href="[https://x.com/BhavikPawar1899](https://x.com/BhavikPawar1899)">
-&#x20;   \<img src="[https://cdn.simpleicons.org/x/ffffff](https://cdn.simpleicons.org/x/ffffff)" height="40" alt="X"/>
-&#x20; \</a>
-\</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=BhavikPawar29&style=for-the-badge&color=blue&label=PROFILE+VIEWS"/>
+  <img src="https://img.shields.io/github/stars/BhavikPawar29?style=for-the-badge&color=yellow&label=STARS"/>
+  <img src="https://img.shields.io/github/followers/BhavikPawar29?style=for-the-badge&color=green&label=FOLLOWERS"/>
+</p>
 
 ---
 
-## 🕷️ GitHub Status
+## ![Connect](https://img.shields.io/badge/Connect_With_Me-0d1117?style=for-the-badge&labelColor=1f6feb&color=0d1117)
 
-\<p align="center">
-&#x20; \<img width="49%" src="[https://github-readme-stats-one-phi-90.vercel.app/api?username=BhavikPawar29&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=E62429&icon_color=0476F2](https://github-readme-stats-one-phi-90.vercel.app/api?username=BhavikPawar29\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=E62429\&icon_color=0476F2)"/>
-&#x20; \<img width="49%" src="[https://github-readme-stats-one-phi-90.vercel.app/api/top-langs/?username=BhavikPawar29&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=E62429&hide=Jupyter%20Notebook&size_weight=0.3&count_weight=0.7&langs_count=8](https://github-readme-stats-one-phi-90.vercel.app/api/top-langs/?username=BhavikPawar29\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=E62429\&hide=Jupyter%20Notebook\&size_weight=0.3\&count_weight=0.7\&langs_count=8)"/>
-\</p>
-
-\<p align="center">
-&#x20; \<img width="70%" src="[https://streak-stats.demolab.com?user=BhavikPawar29&theme=tokyonight&hide_border=true&background=0D1117&ring=E62429&fire=0476F2&currStreakLabel=E62429](https://streak-stats.demolab.com?user=BhavikPawar29\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=E62429\&fire=0476F2\&currStreakLabel=E62429)"/>
-\</p>
-
----
-
-## 🕸️ Languages and Tools
-
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,cpp,java,js,rust,sql](https://skillicons.dev/icons?i=python,cpp,java,js,rust,sql)"/>
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=fastapi,django,flask,nodejs](https://skillicons.dev/icons?i=fastapi,django,flask,nodejs)"/>
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis,mongodb,docker,aws](https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis,mongodb,docker,aws)"/>
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn](https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn)"/>
-&#x20; \<img src="[https://cdn.simpleicons.org/langchain](https://cdn.simpleicons.org/langchain)" height="48"/>
-&#x20; \<img src="[https://cdn.simpleicons.org/huggingface](https://cdn.simpleicons.org/huggingface)" height="48"/>
-\</p>
+<p align="center">
+<a href="mailto:bhavikdeepawar007@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="40"/></a>
+<a href="https://www.linkedin.com/in/bhavik-pawar-6022a2289"><img src="https://skillicons.dev/icons?i=linkedin" height="40"/></a>
+<a href="https://github.com/BhavikPawar29"><img src="https://skillicons.dev/icons?i=github" height="40"/></a>
+<a href="https://www.instagram.com/hereslooking.atyou"><img src="https://skillicons.dev/icons?i=instagram" height="40"/></a>
+<a href="https://x.com/BhavikPawar1899">
+  <img src="https://cdn.simpleicons.org/x/ffffff" height="40" alt="X"/>
+</a>
+</p>
 
 ---
 
-## 🕷️ Featured Projects
+## ![GitHub Status](https://img.shields.io/badge/GitHub_Status-0d1117?style=for-the-badge&labelColor=e3a517&color=0d1117)
 
-| Project          | Description                                                                                                                                                                       |
-| :--------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **CloudRack**    | A Rust-based cloud storage and backend infrastructure project.                                                                                                                    |
-| **Sanctum**      | Multi-tenant SaaS backend with authentication, RBAC, and scalable architecture.                                                                                                   |
-| **VectorDoc**    | RAG-based document intelligence system using embeddings + LLMs.                                                                                                                   |
-| **Breaking Ice** | Community ice-breaking platform. \<img src="[https://img.shields.io/badge/COMPLETED-0476F2?style=flat-square](https://img.shields.io/badge/COMPLETED-0476F2?style=flat-square)"/> |
+<p align="center">
+  <img width="49%" src="https://github-readme-stats-one-phi-90.vercel.app/api?username=BhavikPawar29&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+  <img width="49%" src="https://github-readme-stats-one-phi-90.vercel.app/api/top-langs/?username=BhavikPawar29&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&size_weight=0.5&count_weight=0.5&langs_count=8" />
+</p>
 
----
-
-## 🕸️ Tech Stack
-
-### Languages
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-111?style=for-the-badge&logo=python](https://img.shields.io/badge/Python-111?style=for-the-badge\&logo=python)"/>
-&#x20; \<img src="[https://img.shields.io/badge/C++-111?style=for-the-badge&logo=c%2B%2B](https://img.shields.io/badge/C++-111?style=for-the-badge\&logo=c%2B%2B)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Java-111?style=for-the-badge&logo=java](https://img.shields.io/badge/Java-111?style=for-the-badge\&logo=java)"/>
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-111?style=for-the-badge&logo=javascript](https://img.shields.io/badge/JavaScript-111?style=for-the-badge\&logo=javascript)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Rust-111?style=for-the-badge&logo=rust](https://img.shields.io/badge/Rust-111?style=for-the-badge\&logo=rust)"/>
-&#x20; \<img src="[https://img.shields.io/badge/SQL-111?style=for-the-badge&logo=mysql](https://img.shields.io/badge/SQL-111?style=for-the-badge\&logo=mysql)"/>
-\</p>
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=BhavikPawar29&theme=tokyonight&hide_border=true&background=0D1117" />
+</p>
 
 ---
 
-### Backend & Systems
+## ![Languages and Tools](https://img.shields.io/badge/Languages_&_Tools-0d1117?style=for-the-badge&labelColor=238636&color=0d1117)
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/FastAPI-111?style=for-the-badge&logo=fastapi](https://img.shields.io/badge/FastAPI-111?style=for-the-badge\&logo=fastapi)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Django-111?style=for-the-badge&logo=django](https://img.shields.io/badge/Django-111?style=for-the-badge\&logo=django)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Flask-111?style=for-the-badge&logo=flask](https://img.shields.io/badge/Flask-111?style=for-the-badge\&logo=flask)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Node.js-111?style=for-the-badge&logo=node.js](https://img.shields.io/badge/Node.js-111?style=for-the-badge\&logo=node.js)"/>
-&#x20; \<img src="[https://img.shields.io/badge/REST%20APIs-111?style=for-the-badge](https://img.shields.io/badge/REST%20APIs-111?style=for-the-badge)"/>
-\</p>
-
----
-
-### AI / ML & Data
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/TensorFlow-111?style=for-the-badge&logo=tensorflow](https://img.shields.io/badge/TensorFlow-111?style=for-the-badge\&logo=tensorflow)"/>
-&#x20; \<img src="[https://img.shields.io/badge/PyTorch-111?style=for-the-badge&logo=pytorch](https://img.shields.io/badge/PyTorch-111?style=for-the-badge\&logo=pytorch)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Scikit--Learn-111?style=for-the-badge&logo=scikitlearn](https://img.shields.io/badge/Scikit--Learn-111?style=for-the-badge\&logo=scikitlearn)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Pandas-111?style=for-the-badge&logo=pandas](https://img.shields.io/badge/Pandas-111?style=for-the-badge\&logo=pandas)"/>
-&#x20; \<img src="[https://img.shields.io/badge/NumPy-111?style=for-the-badge&logo=numpy](https://img.shields.io/badge/NumPy-111?style=for-the-badge\&logo=numpy)"/>
-&#x20; \<img src="[https://img.shields.io/badge/LangChain-111?style=for-the-badge](https://img.shields.io/badge/LangChain-111?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/HuggingFace-111?style=for-the-badge](https://img.shields.io/badge/HuggingFace-111?style=for-the-badge)"/>
-\</p>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,cpp,java,js,rust,sql" />
+</p>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=fastapi,django,flask,nodejs" />
+</p>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis,mongodb,docker,aws" />
+</p>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn" />
+<img src="https://cdn.simpleicons.org/langchain" height="48"/>
+<img src="https://cdn.simpleicons.org/huggingface" height="48"/>
+</p>
 
 ---
 
-### Databases & Infrastructure
+## ![Featured Projects](https://img.shields.io/badge/Featured_Projects-0d1117?style=for-the-badge&labelColor=b94848&color=0d1117)
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/PostgreSQL-111?style=for-the-badge&logo=postgresql](https://img.shields.io/badge/PostgreSQL-111?style=for-the-badge\&logo=postgresql)"/>
-&#x20; \<img src="[https://img.shields.io/badge/MySQL-111?style=for-the-badge&logo=mysql](https://img.shields.io/badge/MySQL-111?style=for-the-badge\&logo=mysql)"/>
-&#x20; \<img src="[https://img.shields.io/badge/SQLite-111?style=for-the-badge&logo=sqlite](https://img.shields.io/badge/SQLite-111?style=for-the-badge\&logo=sqlite)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Redis-111?style=for-the-badge&logo=redis](https://img.shields.io/badge/Redis-111?style=for-the-badge\&logo=redis)"/>
-&#x20; \<img src="[https://img.shields.io/badge/MongoDB-111?style=for-the-badge&logo=mongodb](https://img.shields.io/badge/MongoDB-111?style=for-the-badge\&logo=mongodb)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Docker-111?style=for-the-badge&logo=docker](https://img.shields.io/badge/Docker-111?style=for-the-badge\&logo=docker)"/>
-&#x20; \<img src="[https://img.shields.io/badge/AWS-111?style=for-the-badge&logo=amazonaws](https://img.shields.io/badge/AWS-111?style=for-the-badge\&logo=amazonaws)"/>
-\</p>
+![Sanctum](https://img.shields.io/badge/Sanctum-0d1117?style=flat-square&labelColor=6e40c9&color=0d1117)<br/>
+Multi-tenant SaaS backend with authentication, RBAC, and scalable architecture.
 
----
+![VectorDoc](https://img.shields.io/badge/VectorDoc-0d1117?style=flat-square&labelColor=1f6feb&color=0d1117)<br/>
+RAG-based document intelligence system using embeddings + LLMs.
 
-### Tools & Environment
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Git-111?style=for-the-badge&logo=git](https://img.shields.io/badge/Git-111?style=for-the-badge\&logo=git)"/>
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-111?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-111?style=for-the-badge\&logo=github)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Linux-111?style=for-the-badge&logo=linux](https://img.shields.io/badge/Linux-111?style=for-the-badge\&logo=linux)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Jupyter-111?style=for-the-badge&logo=jupyter](https://img.shields.io/badge/Jupyter-111?style=for-the-badge\&logo=jupyter)"/>
-&#x20; \<img src="[https://img.shields.io/badge/VS%20Code-111?style=for-the-badge&logo=visualstudiocode](https://img.shields.io/badge/VS%20Code-111?style=for-the-badge\&logo=visualstudiocode)"/>
-&#x20; \<img src="[https://img.shields.io/badge/IntelliJ-111?style=for-the-badge&logo=intellijidea](https://img.shields.io/badge/IntelliJ-111?style=for-the-badge\&logo=intellijidea)"/>
-\</p>
+![Stock Pipeline](https://img.shields.io/badge/Stock_Prediction_Pipeline-0d1117?style=flat-square&labelColor=238636&color=0d1117)<br/>
+ML pipeline using RSI, MACD, OBV indicators for NIFTY50.
 
 ---
 
-## 🕸️ Portfolio
+## ![Tech Stack](https://img.shields.io/badge/Tech_Stack-0d1117?style=for-the-badge&labelColor=e3a517&color=0d1117)
 
-\<p align="center">   \<a href="[https://bhavik-pawar.vercel.app/](https://bhavik-pawar.vercel.app/)">     \<img src="[https://img.shields.io/badge/Visit%20Portfolio-111?style=for-the-badge&logo=vercel&logoColor=E62429](https://img.shields.io/badge/Visit%20Portfolio-111?style=for-the-badge\&logo=vercel\&logoColor=E62429)"/>   \</a> \</p>
+### ![Languages](https://img.shields.io/badge/Languages-0d1117?style=flat-square&labelColor=1f6feb&color=0d1117)
+<p align="center">
+<img src="https://img.shields.io/badge/Python-111?style=for-the-badge&logo=python"/>
+<img src="https://img.shields.io/badge/C++-111?style=for-the-badge&logo=c%2B%2B"/>
+<img src="https://img.shields.io/badge/Java-111?style=for-the-badge&logo=java"/>
+<img src="https://img.shields.io/badge/JavaScript-111?style=for-the-badge&logo=javascript"/>
+<img src="https://img.shields.io/badge/Rust-111?style=for-the-badge&logo=rust"/>
+<img src="https://img.shields.io/badge/SQL-111?style=for-the-badge&logo=mysql"/>
+</p>
 
 ---
 
-\<!-- ================= FOOTER ================= -->
+### ![Backend](https://img.shields.io/badge/Backend_&_Systems-0d1117?style=flat-square&labelColor=238636&color=0d1117)
+<p align="center">
+<img src="https://img.shields.io/badge/FastAPI-111?style=for-the-badge&logo=fastapi"/>
+<img src="https://img.shields.io/badge/Django-111?style=for-the-badge&logo=django"/>
+<img src="https://img.shields.io/badge/Flask-111?style=for-the-badge&logo=flask"/>
+<img src="https://img.shields.io/badge/Node.js-111?style=for-the-badge&logo=node.js"/>
+<img src="https://img.shields.io/badge/REST%20APIs-111?style=for-the-badge"/>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/BhavikPawar29/BhavikPawar29/main/assets/bg8.jpg](https://raw.githubusercontent.com/BhavikPawar29/BhavikPawar29/main/assets/bg8.jpg)" width="900" height="500"/>
-\</p>
+---
 
-\<p align="center">
-&#x20; \<sub>With great curiosity comes great creation. 🕷️\</sub>
-\</p>
+### ![AI ML](https://img.shields.io/badge/AI_/_ML_&_Data-0d1117?style=flat-square&labelColor=6e40c9&color=0d1117)
+<p align="center">
+<img src="https://img.shields.io/badge/TensorFlow-111?style=for-the-badge&logo=tensorflow"/>
+<img src="https://img.shields.io/badge/PyTorch-111?style=for-the-badge&logo=pytorch"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-111?style=for-the-badge&logo=scikitlearn"/>
+<img src="https://img.shields.io/badge/Pandas-111?style=for-the-badge&logo=pandas"/>
+<img src="https://img.shields.io/badge/NumPy-111?style=for-the-badge&logo=numpy"/>
+<img src="https://img.shields.io/badge/LangChain-111?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/HuggingFace-111?style=for-the-badge"/>
+</p>
 
+---
 
+### ![Databases](https://img.shields.io/badge/Databases_&_Infra-0d1117?style=flat-square&labelColor=b94848&color=0d1117)
+<p align="center">
+<img src="https://img.shields.io/badge/PostgreSQL-111?style=for-the-badge&logo=postgresql"/>
+<img src="https://img.shields.io/badge/MySQL-111?style=for-the-badge&logo=mysql"/>
+<img src="https://img.shields.io/badge/SQLite-111?style=for-the-badge&logo=sqlite"/>
+<img src="https://img.shields.io/badge/Redis-111?style=for-the-badge&logo=redis"/>
+<img src="https://img.shields.io/badge/MongoDB-111?style=for-the-badge&logo=mongodb"/>
+<img src="https://img.shields.io/badge/Docker-111?style=for-the-badge&logo=docker"/>
+<img src="https://img.shields.io/badge/AWS-111?style=for-the-badge&logo=amazonaws"/>
+</p>
+
+---
+
+### ![Tools](https://img.shields.io/badge/Tools_&_Environment-0d1117?style=flat-square&labelColor=e3a517&color=0d1117)
+<p align="center">
+<img src="https://img.shields.io/badge/Git-111?style=for-the-badge&logo=git"/>
+<img src="https://img.shields.io/badge/GitHub-111?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/Linux-111?style=for-the-badge&logo=linux"/>
+<img src="https://img.shields.io/badge/Jupyter-111?style=for-the-badge&logo=jupyter"/>
+<img src="https://img.shields.io/badge/VS%20Code-111?style=for-the-badge&logo=visualstudiocode"/>
+<img src="https://img.shields.io/badge/IntelliJ-111?style=for-the-badge&logo=intellijidea"/>
+</p>
+
+---
+
+## ![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&labelColor=D14836&color=0d1117)
+
+<p align="center">
+  <a href="https://bhavik-pawar.vercel.app/">
+    <img src="https://img.shields.io/badge/Visit%20Portfolio-111?style=for-the-badge" />
+  </a>
+</p>
+
+---
+
+<!-- FOOTER IMAGE -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/BhavikPawar29/BhavikPawar29/main/assets/bg8.jpg" width="900" height="500"/>
+</p>
