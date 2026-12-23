@@ -46,7 +46,7 @@
 <tr>
 <td width="65%" valign="middle">
 
-Hey there! I'm **Bhavik Pawar**, a Computer Science student who enjoys exploring technology, understanding how things work, and solving problems. I'm particularly interested in systems programming, backend engineering, and the evolving world of AI. I enjoy learning new concepts and turning ideas into practical projects.
+I'm a Computer Science student who enjoys exploring technology, understanding how things work, and solving problems. I'm particularly interested in systems programming, backend engineering, and the evolving world of AI. I enjoy learning new concepts and turning ideas into practical projects.
 
 <p align="center">
 🦀 Learning Rust & Systems Programming<br/>
