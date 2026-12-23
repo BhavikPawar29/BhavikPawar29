@@ -39,7 +39,7 @@
 
 ---
 
-## ![About Me](https://img.shields.io/badge/ABOUT_ME-0D1117?style=for-the-badge&labelColor=14B8A6&color=0D1117)
+## ![About Me](https://img.shields.io/badge/01_—_ABOUT_ME-0D1117?style=for-the-badge&labelColor=14B8A6&color=0D1117)
 
 <table>
 <tr>
@@ -76,7 +76,7 @@ I believe in learning by building — understanding concepts from first principl
 
 ---
 
-## ![Profile Snapshot](https://img.shields.io/badge/PROFILE_SNAPSHOT-0D1117?style=for-the-badge&labelColor=14B8A6&color=0D1117)
+## ![Profile Snapshot](https://img.shields.io/badge/02_—_PROFILE_SNAPSHOT-0D1117?style=for-the-badge&labelColor=14B8A6&color=0D1117)
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=BhavikPawar29&style=for-the-badge&color=111111&label=PROFILE+VIEWS"/>
@@ -88,7 +88,7 @@ I believe in learning by building — understanding concepts from first principl
 
 ---
 
-## ![GitHub Stats](https://img.shields.io/badge/GITHUB_STATS-0D1117?style=for-the-badge&labelColor=14B8A6&color=0D1117)
+## ![GitHub Stats](https://img.shields.io/badge/03_—_GITHUB_STATS-0D1117?style=for-the-badge&labelColor=14B8A6&color=0D1117)
 
 <p align="center">
   <img width="49%" src="https://github-readme-stats-one-phi-90.vercel.app/api?username=BhavikPawar29&show_icons=true&hide_border=true&bg_color=0D1117&title_color=14B8A6&text_color=C9D1D9&icon_color=E63946&ring_color=14B8A6"/>
@@ -101,7 +101,7 @@ I believe in learning by building — understanding concepts from first principl
 
 ---
 
-## ![Selected Works](https://img.shields.io/badge/SELECTED_WORKS-0D1117?style=for-the-badge&labelColor=14B8A6&color=0D1117)
+## ![Selected Works](https://img.shields.io/badge/04_—_SELECTED_WORKS-0D1117?style=for-the-badge&labelColor=14B8A6&color=0D1117)
 
 <table width="100%">
 <tr>
@@ -171,7 +171,7 @@ RAG-based document intelligence system using embeddings and LLMs.
 
 ---
 
-## ![Tech Stack](https://img.shields.io/badge/TECH_STACK-0D1117?style=for-the-badge&labelColor=14B8A6&color=0D1117)
+## ![Tech Stack](https://img.shields.io/badge/05_—_TECH_STACK-0D1117?style=for-the-badge&labelColor=14B8A6&color=0D1117)
 
 ### ![Languages](https://img.shields.io/badge/LANGUAGES-111111?style=flat-square&labelColor=14B8A6&color=111111)
 
@@ -240,7 +240,7 @@ RAG-based document intelligence system using embeddings and LLMs.
 
 ---
 
-## ![Portfolio](https://img.shields.io/badge/PORTFOLIO-0D1117?style=for-the-badge&labelColor=14B8A6&color=0D1117)
+## ![Portfolio](https://img.shields.io/badge/06_—_PORTFOLIO-0D1117?style=for-the-badge&labelColor=14B8A6&color=0D1117)
 
 <p align="center">
   <a href="https://bhavik-pawar.vercel.app/">
