@@ -27,10 +27,11 @@
 &nbsp;&nbsp;![AI](https://img.shields.io/badge/AI_World_Models-6e40c9?style=flat-square&logo=OpenAI&logoColor=white)
 
 ![Ask Me](https://img.shields.io/badge/Ask_Me_About-0d1117?style=for-the-badge&labelColor=b94848&color=0d1117)<br/>
-&nbsp;&nbsp;![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+&nbsp;&nbsp;
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 
 ![Contact](https://img.shields.io/badge/Reach_Me_At-0d1117?style=for-the-badge&labelColor=D14836&color=0d1117)<br/>
 &nbsp;&nbsp;[![Gmail](https://img.shields.io/badge/bhavikdeepawar007@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:bhavikdeepawar007@gmail.com)
@@ -75,7 +76,7 @@
 
 <p align="center">
   <img width="49%" src="https://github-readme-stats-one-phi-90.vercel.app/api?username=BhavikPawar29&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-  <img width="49%" src="https://github-readme-stats-one-phi-90.vercel.app/api/top-langs/?username=BhavikPawar29&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+  <img width="49%" src="https://github-readme-stats-one-phi-90.vercel.app/api/top-langs/?username=BhavikPawar29&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&size_weight=0.5&count_weight=0.5&langs_count=8" />
 </p>
 
 <p align="center">
