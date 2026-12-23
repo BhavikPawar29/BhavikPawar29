@@ -93,19 +93,15 @@ Hey there! I'm **Bhavik Pawar**, a Computer Science student who enjoys exploring
 --- -->
 
 
-## ![GitHub Status](https://img.shields.io/badge/GitHub_Activity-0d1117?style=for-the-badge&labelColor=238636&color=0d1117)
+## ![GitHub Stats](https://img.shields.io/badge/GitHub_Stats-0d1117?style=for-the-badge&labelColor=14B8A6&color=0d1117)
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats-one-phi-90.vercel.app/api?username=BhavikPawar29&show_icons=true&hide_border=true&bg_color=0D1117&title_color=2DD4BF&text_color=C9D1D9&icon_color=2DD4BF&border_color=30363D"/>
-  <img width="49%" src="https://github-readme-stats-one-phi-90.vercel.app/api/top-langs/?username=BhavikPawar29&layout=compact&hide_border=true&bg_color=0D1117&title_color=2DD4BF&text_color=C9D1D9&langs_count=6&hide=Jupyter%20Notebook"/>
+  <img width="49%" src="https://github-readme-stats-one-phi-90.vercel.app/api?username=BhavikPawar29&show_icons=true&hide_border=true&bg_color=0D1117&title_color=14B8A6&text_color=C9D1D9&icon_color=E63946&ring_color=14B8A6"/>
+  <img width="49%" src="https://github-readme-stats-one-phi-90.vercel.app/api/top-langs/?username=BhavikPawar29&layout=compact&hide_border=true&bg_color=0D1117&title_color=14B8A6&text_color=C9D1D9&hide=Jupyter%20Notebook&langs_count=8"/>
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=BhavikPawar29&hide_border=true&background=0D1117&ring=2DD4BF&fire=2DD4BF&currStreakLabel=2DD4BF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E"/>
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=BhavikPawar29&bg_color=0D1117&color=C9D1D9&line=2DD4BF&point=FFFFFF&area=true&hide_border=true"/>
+  <img width="70%" src="https://streak-stats.demolab.com?user=BhavikPawar29&hide_border=true&background=0D1117&ring=14B8A6&fire=E63946&currStreakLabel=14B8A6&sideNums=C9D1D9&currStreakNum=FFFFFF&sideLabels=8B949E&dates=8B949E"/>
 </p>
 
 
