@@ -41,7 +41,7 @@
 <h2 align="center">Hello There !!! I'm Bhavik Pawar</h2>
 
 
-## ![About Me](https://img.shields.io/badge/01_—_ABOUT_ME-0d1117?style=for-the-badge&labelColor=14B8A6&color=0d1117)
+## ![About Me](https://img.shields.io/badge/ABOUT_ME-0d1117?style=for-the-badge&labelColor=14B8A6&color=0d1117)
 
 <table>
 <tr>
@@ -174,71 +174,71 @@ RAG-based document intelligence system using embeddings and LLMs.
 
 
 
-## ![Tech Stack](https://img.shields.io/badge/Tech_Stack-0d1117?style=for-the-badge&labelColor=e3a517&color=0d1117)
+## ![Tech Stack](https://img.shields.io/badge/02_—_TECH_STACK-0d1117?style=for-the-badge&labelColor=14B8A6&color=0d1117)
 
-### ![Languages](https://img.shields.io/badge/Languages-0d1117?style=flat-square&labelColor=1f6feb&color=0d1117)
+### ![Languages](https://img.shields.io/badge/LANGUAGES-111111?style=flat-square&labelColor=14B8A6&color=111111)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Rust-111?style=for-the-badge&logo=rust"/>
-  <img src="https://img.shields.io/badge/Python-111?style=for-the-badge&logo=python"/>
-  <img src="https://img.shields.io/badge/C++-111?style=for-the-badge&logo=c%2B%2B"/>
-  <img src="https://img.shields.io/badge/Java-111?style=for-the-badge&logo=java"/>
-  <img src="https://img.shields.io/badge/JavaScript-111?style=for-the-badge&logo=javascript"/>
-  <img src="https://img.shields.io/badge/SQL-111?style=for-the-badge&logo=mysql"/>
+  <img src="https://img.shields.io/badge/Rust-111111?style=for-the-badge&logo=rust&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C++-111111?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-111111?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-111111?style=for-the-badge&logo=mysql&logoColor=white"/>
 </p>
 
 ---
 
-### ![Backend](https://img.shields.io/badge/Backend_&_Systems-0d1117?style=flat-square&labelColor=238636&color=0d1117)
+### ![Backend](https://img.shields.io/badge/BACKEND_&_SYSTEMS-111111?style=flat-square&labelColor=14B8A6&color=111111)
 
 <p align="center">
-   <img src="https://img.shields.io/badge/Axum-111?style=for-the-badge&logo=rust&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FastAPI-111?style=for-the-badge&logo=fastapi"/>
-  <img src="https://img.shields.io/badge/Django-111?style=for-the-badge&logo=django"/>
-  <img src="https://img.shields.io/badge/Flask-111?style=for-the-badge&logo=flask"/>
-  <img src="https://img.shields.io/badge/Node.js-111?style=for-the-badge&logo=node.js"/>
-  <img src="https://img.shields.io/badge/REST%20APIs-111?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Axum-111111?style=for-the-badge&logo=rust&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FastAPI-111111?style=for-the-badge&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Django-111111?style=for-the-badge&logo=django&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Flask-111111?style=for-the-badge&logo=flask&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=node.js&logoColor=white"/>
+  <img src="https://img.shields.io/badge/REST_APIs-111111?style=for-the-badge&logoColor=white"/>
 </p>
 
 ---
 
-### ![AI ML](https://img.shields.io/badge/AI_/_ML_&_Data-0d1117?style=flat-square&labelColor=6e40c9&color=0d1117)
+### ![AI ML](https://img.shields.io/badge/AI_&_MACHINE_LEARNING-111111?style=flat-square&labelColor=E63946&color=111111)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/TensorFlow-111?style=for-the-badge&logo=tensorflow"/>
-  <img src="https://img.shields.io/badge/PyTorch-111?style=for-the-badge&logo=pytorch"/>
-  <img src="https://img.shields.io/badge/Scikit--Learn-111?style=for-the-badge&logo=scikitlearn"/>
-  <img src="https://img.shields.io/badge/Pandas-111?style=for-the-badge&logo=pandas"/>
-  <img src="https://img.shields.io/badge/NumPy-111?style=for-the-badge&logo=numpy"/>
-  <img src="https://img.shields.io/badge/LangChain-111?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/HuggingFace-111?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/TensorFlow-111111?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PyTorch-111111?style=for-the-badge&logo=pytorch&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Scikit--Learn-111111?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-111111?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-111111?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LangChain-111111?style=for-the-badge&logo=chainlink&logoColor=white"/>
+  <img src="https://img.shields.io/badge/HuggingFace-111111?style=for-the-badge&logo=huggingface&logoColor=white"/>
 </p>
 
 ---
 
-### ![Databases](https://img.shields.io/badge/Databases_&_Infra-0d1117?style=flat-square&labelColor=b94848&color=0d1117)
+### ![Databases](https://img.shields.io/badge/DATABASES_&_INFRASTRUCTURE-111111?style=flat-square&labelColor=14B8A6&color=111111)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PostgreSQL-111?style=for-the-badge&logo=postgresql"/>
-  <img src="https://img.shields.io/badge/MySQL-111?style=for-the-badge&logo=mysql"/>
-  <img src="https://img.shields.io/badge/SQLite-111?style=for-the-badge&logo=sqlite"/>
-  <img src="https://img.shields.io/badge/Redis-111?style=for-the-badge&logo=redis"/>
-  <img src="https://img.shields.io/badge/MongoDB-111?style=for-the-badge&logo=mongodb"/>
-  <img src="https://img.shields.io/badge/Docker-111?style=for-the-badge&logo=docker"/>
-  <img src="https://img.shields.io/badge/AWS-111?style=for-the-badge&logo=amazonaws"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-111111?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-111111?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQLite-111111?style=for-the-badge&logo=sqlite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Redis-111111?style=for-the-badge&logo=redis&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MongoDB-111111?style=for-the-badge&logo=mongodb&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-111111?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS-111111?style=for-the-badge&logo=amazonaws&logoColor=white"/>
 </p>
 
 ---
 
-### ![Tools](https://img.shields.io/badge/Tools_&_Environment-0d1117?style=flat-square&labelColor=e3a517&color=0d1117)
+### ![Tools](https://img.shields.io/badge/TOOLS_&_ENVIRONMENT-111111?style=flat-square&labelColor=E63946&color=111111)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Git-111?style=for-the-badge&logo=git"/>
-  <img src="https://img.shields.io/badge/GitHub-111?style=for-the-badge&logo=github"/>
-  <img src="https://img.shields.io/badge/Linux-111?style=for-the-badge&logo=linux"/>
-  <img src="https://img.shields.io/badge/Jupyter-111?style=for-the-badge&logo=jupyter"/>
-  <img src="https://img.shields.io/badge/VS%20Code-111?style=for-the-badge&logo=visualstudiocode"/>
-  <img src="https://img.shields.io/badge/IntelliJ-111?style=for-the-badge&logo=intellijidea"/>
+  <img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Jupyter-111111?style=for-the-badge&logo=jupyter&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VS_Code-111111?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+  <img src="https://img.shields.io/badge/IntelliJ-111111?style=for-the-badge&logo=intellijidea&logoColor=white"/>
 </p>
 
 ---
