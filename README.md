@@ -40,20 +40,28 @@
 
 <h2 align="center">Hello There !!! I'm Bhavik Pawar</h2>
 
-## ![About Me](https://img.shields.io/badge/About_Me-0d1117?style=for-the-badge&labelColor=238636&color=0d1117)
+
+## ![About Me](https://img.shields.io/badge/01_—_ABOUT_ME-0d1117?style=for-the-badge&labelColor=14B8A6&color=0d1117)
 
 <table>
 <tr>
 <td width="65%" valign="middle">
 
-I'm a Computer Science student who enjoys exploring technology, understanding how things work, and solving problems. I'm particularly interested in systems programming, backend engineering, and the evolving world of AI. I enjoy learning new concepts and turning ideas into practical projects.
+I'm a **Computer Science student** fascinated by how technology works beneath the surface. I enjoy exploring systems programming, backend engineering, and the evolving world of AI.
 
-<p align="center">
-🦀 Learning Rust & Systems Programming<br/>
-🤖 Exploring AI & World Models<br/>
-🎬 Passionate Cinephile<br/>
-☁️ Working on CloudRack
+I believe in learning by building — understanding concepts from first principles and turning ideas into practical projects.
+
+<p>
+  <img src="https://img.shields.io/badge/LEARNING-Rust-111111?style=flat-square&logo=rust&logoColor=white"/>
+  <img src="https://img.shields.io/badge/EXPLORING-AI_World_Models-111111?style=flat-square&logo=openai&logoColor=white"/>
 </p>
+
+<p>
+  <img src="https://img.shields.io/badge/BUILDING-CloudRack-111111?style=flat-square&logo=rust&logoColor=white"/>
+  <img src="https://img.shields.io/badge/INTERESTED_IN-Systems_&_Backend-111111?style=flat-square"/>
+</p>
+
+🎬 Outside tech, I'm a passionate cinephile.
 
 </td>
 <td width="35%" align="center" valign="middle">
@@ -61,6 +69,7 @@ I'm a Computer Science student who enjoys exploring technology, understanding ho
 </td>
 </tr>
 </table>
+
 
 <p align="center">
   <a href="https://git.io/typing-svg">
