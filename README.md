@@ -182,11 +182,7 @@
 
 \<!-- FOOTER IMAGE -->
 
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/BhavikPawar29/BhavikPawar29/main/assets/bg8.jpg](https://raw.githubusercontent.com/BhavikPawar29/BhavikPawar29/main/assets/bg8.jpg)" width="900" height="500"/>
-\</p>
+\<p align="center">   \<img src="[https://raw.githubusercontent.com/BhavikPawar29/BhavikPawar29/main/assets/bg8.jpg](https://raw.githubusercontent.com/BhavikPawar29/BhavikPawar29/main/assets/bg8.jpg)" width="900" height="500"/> \</p>
 
-\<p align="center">
-&#x20; \<sub>With great curiosity comes great creation. 🕷️\</sub>
-\</p>
+\<p align="center">   \<sub>With great curiosity comes great creation. 🕷️\</sub> \</p>
 
