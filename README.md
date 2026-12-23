@@ -5,10 +5,7 @@
   <img src="https://raw.githubusercontent.com/BhavikPawar29/BhavikPawar29/main/assets/header_2.png" width="1200" height="700"/>
 </p>
 
-
 ---
-
-
 
 <!-- ================= SOCIAL LINKS ================= -->
 
@@ -40,8 +37,9 @@
 
 <h2 align="center">Hello There !!! I'm Bhavik Pawar</h2>
 
+---
 
-## ![About Me](https://img.shields.io/badge/ABOUT_ME-0d1117?style=for-the-badge&labelColor=14B8A6&color=0d1117)
+## ![About Me](https://img.shields.io/badge/ABOUT_ME-0D1117?style=for-the-badge&labelColor=14B8A6&color=0D1117)
 
 <table>
 <tr>
@@ -65,33 +63,32 @@ I believe in learning by building — understanding concepts from first principl
 
 </td>
 <td width="35%" align="center" valign="middle">
-<img src="https://raw.githubusercontent.com/BhavikPawar29/BhavikPawar29/main/assets/programmer.jpg" width="100%"/>
+  <img src="https://raw.githubusercontent.com/BhavikPawar29/BhavikPawar29/main/assets/programmer.jpg" width="100%"/>
 </td>
 </tr>
 </table>
 
-
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Learning+Rust+%F0%9F%A6%80;Exploring+AI+World+Models+%F0%9F%A4%96;Passionate+Cinephile+%F0%9F%8E%AC" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1000&color=14B8A6&center=true&vCenter=true&width=500&lines=Learning+Rust+%F0%9F%A6%80;Exploring+AI+World+Models+%F0%9F%A4%96;Passionate+Cinephile+%F0%9F%8E%AC" alt="Typing SVG"/>
   </a>
 </p>
 
 ---
 
-## ![Profile Snapshot](https://img.shields.io/badge/Profile_Snapshot-0d1117?style=for-the-badge&labelColor=6e40c9&color=0d1117)
+## ![Profile Snapshot](https://img.shields.io/badge/PROFILE_SNAPSHOT-0D1117?style=for-the-badge&labelColor=14B8A6&color=0D1117)
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=BhavikPawar29&style=for-the-badge&color=blue&label=PROFILE+VIEWS"/>
+  <img src="https://komarev.com/ghpvc/?username=BhavikPawar29&style=for-the-badge&color=111111&label=PROFILE+VIEWS"/>
   &nbsp;
-  <img src="https://img.shields.io/github/stars/BhavikPawar29?style=for-the-badge&color=yellow&label=STARS"/>
+  <img src="https://img.shields.io/github/stars/BhavikPawar29?style=for-the-badge&color=111111&label=STARS"/>
   &nbsp;
-  <img src="https://img.shields.io/github/followers/BhavikPawar29?style=for-the-badge&color=green&label=FOLLOWERS"/>
+  <img src="https://img.shields.io/github/followers/BhavikPawar29?style=for-the-badge&color=111111&label=FOLLOWERS"/>
 </p>
 
 ---
 
-## ![GitHub Stats](https://img.shields.io/badge/GitHub_Stats-0d1117?style=for-the-badge&labelColor=14B8A6&color=0d1117)
+## ![GitHub Stats](https://img.shields.io/badge/GITHUB_STATS-0D1117?style=for-the-badge&labelColor=14B8A6&color=0D1117)
 
 <p align="center">
   <img width="49%" src="https://github-readme-stats-one-phi-90.vercel.app/api?username=BhavikPawar29&show_icons=true&hide_border=true&bg_color=0D1117&title_color=14B8A6&text_color=C9D1D9&icon_color=E63946&ring_color=14B8A6"/>
@@ -102,15 +99,15 @@ I believe in learning by building — understanding concepts from first principl
   <img width="70%" src="https://streak-stats.demolab.com?user=BhavikPawar29&hide_border=true&background=0D1117&ring=14B8A6&fire=E63946&currStreakLabel=14B8A6&sideNums=C9D1D9&currStreakNum=FFFFFF&sideLabels=8B949E&dates=8B949E"/>
 </p>
 
+---
 
-
-## ![Selected Works](https://img.shields.io/badge/Selected_Works-0d1117?style=for-the-badge&labelColor=14B8A6&color=0d1117)
+## ![Selected Works](https://img.shields.io/badge/SELECTED_WORKS-0D1117?style=for-the-badge&labelColor=14B8A6&color=0D1117)
 
 <table width="100%">
 <tr>
 <td width="30%" valign="top">
 
-<img src="https://img.shields.io/badge/CLOUDRACK-14B8A6?style=for-the-badge&logo=rust&logoColor=white"/>
+<img src="https://img.shields.io/badge/CLOUDRACK-111111?style=for-the-badge&logo=rust&logoColor=white"/>
 
 </td>
 <td width="70%">
@@ -127,7 +124,7 @@ Rust-based cloud storage and backend infrastructure project.
 <tr>
 <td width="30%" valign="top">
 
-<img src="https://img.shields.io/badge/BREAKING_ICE-E63946?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/BREAKING_ICE-111111?style=for-the-badge&logoColor=white"/>
 
 </td>
 <td width="70%">
@@ -144,7 +141,7 @@ Community ice-breaking platform.
 <tr>
 <td width="30%" valign="top">
 
-<img src="https://img.shields.io/badge/SANCTUM-14B8A6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SANCTUM-111111?style=for-the-badge&logoColor=white"/>
 
 </td>
 <td width="70%">
@@ -161,7 +158,7 @@ Multi-tenant SaaS backend with authentication, RBAC, and scalable architecture.
 <tr>
 <td width="30%" valign="top">
 
-<img src="https://img.shields.io/badge/VECDOC-E63946?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/VECDOC-111111?style=for-the-badge&logoColor=white"/>
 
 </td>
 <td width="70%">
@@ -172,9 +169,9 @@ RAG-based document intelligence system using embeddings and LLMs.
 </tr>
 </table>
 
+---
 
-
-## ![Tech Stack](https://img.shields.io/badge/02_—_TECH_STACK-0d1117?style=for-the-badge&labelColor=14B8A6&color=0d1117)
+## ![Tech Stack](https://img.shields.io/badge/TECH_STACK-0D1117?style=for-the-badge&labelColor=14B8A6&color=0D1117)
 
 ### ![Languages](https://img.shields.io/badge/LANGUAGES-111111?style=flat-square&labelColor=14B8A6&color=111111)
 
@@ -197,7 +194,7 @@ RAG-based document intelligence system using embeddings and LLMs.
   <img src="https://img.shields.io/badge/Django-111111?style=for-the-badge&logo=django&logoColor=white"/>
   <img src="https://img.shields.io/badge/Flask-111111?style=for-the-badge&logo=flask&logoColor=white"/>
   <img src="https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/REST_APIs-111111?style=for-the-badge&logoColor=white"/>
+  <img src="https://img.shields.io/badge/REST_APIs-111111?style=for-the-badge"/>
 </p>
 
 ---
@@ -210,8 +207,8 @@ RAG-based document intelligence system using embeddings and LLMs.
   <img src="https://img.shields.io/badge/Scikit--Learn-111111?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
   <img src="https://img.shields.io/badge/Pandas-111111?style=for-the-badge&logo=pandas&logoColor=white"/>
   <img src="https://img.shields.io/badge/NumPy-111111?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LangChain-111111?style=for-the-badge&logo=chainlink&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HuggingFace-111111?style=for-the-badge&logo=huggingface&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LangChain-111111?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Hugging_Face-111111?style=for-the-badge&logo=huggingface&logoColor=white"/>
 </p>
 
 ---
@@ -230,7 +227,7 @@ RAG-based document intelligence system using embeddings and LLMs.
 
 ---
 
-### ![Tools](https://img.shields.io/badge/TOOLS_&_ENVIRONMENT-111111?style=flat-square&labelColor=E63946&color=111111)
+### ![Tools](https://img.shields.io/badge/TOOLS_&_ENVIRONMENT-111111?style=flat-square&labelColor=14B8A6&color=111111)
 
 <p align="center">
   <img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=white"/>
@@ -242,11 +239,12 @@ RAG-based document intelligence system using embeddings and LLMs.
 </p>
 
 ---
-## ![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&labelColor=D14836&color=0d1117)
+
+## ![Portfolio](https://img.shields.io/badge/PORTFOLIO-0D1117?style=for-the-badge&labelColor=14B8A6&color=0D1117)
 
 <p align="center">
   <a href="https://bhavik-pawar.vercel.app/">
-    <img src="https://img.shields.io/badge/Visit%20Portfolio-111?style=for-the-badge"/>
+    <img src="https://img.shields.io/badge/VISIT_PORTFOLIO-111111?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
 </p>
 
