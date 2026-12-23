@@ -101,12 +101,18 @@ Hey there! I'm **Bhavik Pawar**, a Computer Science student who enjoys exploring
 
 ---
 
+
 ## ![Tech Stack](https://img.shields.io/badge/Tech_Stack-0d1117?style=for-the-badge&labelColor=e3a517&color=0d1117)
 
 ### ![Languages](https://img.shields.io/badge/Languages-0d1117?style=flat-square&labelColor=1f6feb&color=0d1117)
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,js,rust,sql"/>
+  <img src="https://img.shields.io/badge/Python-111?style=for-the-badge&logo=python"/>
+  <img src="https://img.shields.io/badge/C++-111?style=for-the-badge&logo=c%2B%2B"/>
+  <img src="https://img.shields.io/badge/Java-111?style=for-the-badge&logo=java"/>
+  <img src="https://img.shields.io/badge/JavaScript-111?style=for-the-badge&logo=javascript"/>
+  <img src="https://img.shields.io/badge/Rust-111?style=for-the-badge&logo=rust"/>
+  <img src="https://img.shields.io/badge/SQL-111?style=for-the-badge&logo=mysql"/>
 </p>
 
 ---
@@ -114,7 +120,11 @@ Hey there! I'm **Bhavik Pawar**, a Computer Science student who enjoys exploring
 ### ![Backend](https://img.shields.io/badge/Backend_&_Systems-0d1117?style=flat-square&labelColor=238636&color=0d1117)
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=fastapi,django,flask,nodejs"/>
+  <img src="https://img.shields.io/badge/FastAPI-111?style=for-the-badge&logo=fastapi"/>
+  <img src="https://img.shields.io/badge/Django-111?style=for-the-badge&logo=django"/>
+  <img src="https://img.shields.io/badge/Flask-111?style=for-the-badge&logo=flask"/>
+  <img src="https://img.shields.io/badge/Node.js-111?style=for-the-badge&logo=node.js"/>
+  <img src="https://img.shields.io/badge/REST%20APIs-111?style=for-the-badge"/>
 </p>
 
 ---
@@ -122,9 +132,13 @@ Hey there! I'm **Bhavik Pawar**, a Computer Science student who enjoys exploring
 ### ![AI ML](https://img.shields.io/badge/AI_/_ML_&_Data-0d1117?style=flat-square&labelColor=6e40c9&color=0d1117)
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn"/>
-  <img src="https://cdn.simpleicons.org/langchain" height="48" alt="LangChain"/>
-  <img src="https://cdn.simpleicons.org/huggingface" height="48" alt="Hugging Face"/>
+  <img src="https://img.shields.io/badge/TensorFlow-111?style=for-the-badge&logo=tensorflow"/>
+  <img src="https://img.shields.io/badge/PyTorch-111?style=for-the-badge&logo=pytorch"/>
+  <img src="https://img.shields.io/badge/Scikit--Learn-111?style=for-the-badge&logo=scikitlearn"/>
+  <img src="https://img.shields.io/badge/Pandas-111?style=for-the-badge&logo=pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-111?style=for-the-badge&logo=numpy"/>
+  <img src="https://img.shields.io/badge/LangChain-111?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/HuggingFace-111?style=for-the-badge"/>
 </p>
 
 ---
@@ -132,7 +146,13 @@ Hey there! I'm **Bhavik Pawar**, a Computer Science student who enjoys exploring
 ### ![Databases](https://img.shields.io/badge/Databases_&_Infra-0d1117?style=flat-square&labelColor=b94848&color=0d1117)
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis,mongodb,docker,aws"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-111?style=for-the-badge&logo=postgresql"/>
+  <img src="https://img.shields.io/badge/MySQL-111?style=for-the-badge&logo=mysql"/>
+  <img src="https://img.shields.io/badge/SQLite-111?style=for-the-badge&logo=sqlite"/>
+  <img src="https://img.shields.io/badge/Redis-111?style=for-the-badge&logo=redis"/>
+  <img src="https://img.shields.io/badge/MongoDB-111?style=for-the-badge&logo=mongodb"/>
+  <img src="https://img.shields.io/badge/Docker-111?style=for-the-badge&logo=docker"/>
+  <img src="https://img.shields.io/badge/AWS-111?style=for-the-badge&logo=amazonaws"/>
 </p>
 
 ---
@@ -140,11 +160,15 @@ Hey there! I'm **Bhavik Pawar**, a Computer Science student who enjoys exploring
 ### ![Tools](https://img.shields.io/badge/Tools_&_Environment-0d1117?style=flat-square&labelColor=e3a517&color=0d1117)
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,linux,jupyter,vscode,idea"/>
+  <img src="https://img.shields.io/badge/Git-111?style=for-the-badge&logo=git"/>
+  <img src="https://img.shields.io/badge/GitHub-111?style=for-the-badge&logo=github"/>
+  <img src="https://img.shields.io/badge/Linux-111?style=for-the-badge&logo=linux"/>
+  <img src="https://img.shields.io/badge/Jupyter-111?style=for-the-badge&logo=jupyter"/>
+  <img src="https://img.shields.io/badge/VS%20Code-111?style=for-the-badge&logo=visualstudiocode"/>
+  <img src="https://img.shields.io/badge/IntelliJ-111?style=for-the-badge&logo=intellijidea"/>
 </p>
 
 ---
-
 ## ![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&labelColor=D14836&color=0d1117)
 
 <p align="center">
