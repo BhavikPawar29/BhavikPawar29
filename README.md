@@ -45,7 +45,7 @@
 
 I'm a **Computer Science Enggering** fascinated by how technology works beneath the surface. I enjoy exploring systems programming, backend engineering, and the evolving world of AI.
 
-I believe in learning by building — understanding concepts from first principles and turning ideas into practical projects.
+I believe in learning by building, understanding concepts from first principles and turning ideas into practical projects.
 
 <p>
   <img src="https://img.shields.io/badge/LEARNING-Rust-111111?style=flat-square&logo=rust&logoColor=white"/>
